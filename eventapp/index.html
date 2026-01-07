@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EventApp — Demo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#home">EventApp</a>
+      <nav class="main-nav">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#events">Events</a>
+        <a id="auth-link" href="#login">Login</a>
+        <a id="signup-link" href="#signup">Sign up</a>
+        <a id="create-link" href="#create">Create Event</a>
+        <a id="users-link" href="#users" style="display:none">Users</a>
+        <a href="#about">About</a>
+        <a id="cart-link" href="#cart">Cart (0)</a>
+      </nav>
+      <button id="mobile-nav-btn" class="mobile-nav">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Summer Music Festival 2026</h1>
+      <p class="hero-sub">Join us for a day of live music, food trucks, and community fun — June 12, 2026.</p>
+      <p><a class="btn" href="#events">Explore Events</a></p>
+    </div>
+  </section>
+
+  <main id="app" class="container"></main>
+  <div id="modal-root" aria-hidden="true"></div>
+
+  <footer class="site-footer">
+    <div class="container">© EventApp Demo</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
